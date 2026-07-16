@@ -8,7 +8,8 @@ A responsive multi-page internship website developed as part of the **Allied Sof
 
 ##  Live Demo
 
- https://https://Aiman350.github.io/ASE-DevOps-Lab/
+https://aiman350.github.io/ASE-DevOps-Lab/
+
 
 ---
 
